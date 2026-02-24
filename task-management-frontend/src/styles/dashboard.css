@@ -1,0 +1,62 @@
+.dashboard {
+    max-width: 1400px;      /* or 1200px depending on design */
+    width: 100%;
+    margin: 40px auto;      /* center horizontally */
+    padding: 0 50px;        /* 50px left & right spacing */
+    box-sizing: border-box; /* include padding inside width */
+}
+.task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.task-form input {
+    flex: 1;
+    padding: 8px;
+    font-size: 14px;
+}
+
+.task-form button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-card {
+    padding: 15px;
+    border-radius: 8px;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-card.todo {
+    border-left: 5px solid gray;
+}
+
+.task-card.in_progress {
+    border-left: 5px solid orange;
+}
+
+.task-card.done {
+    border-left: 5px solid green;
+}
+
+.task-actions button {
+    margin-left: 8px;
+    padding: 5px 8px;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+}
